@@ -1,0 +1,19 @@
+# Core Data & Numerics
+pandas
+numpy
+
+# Machine Learning & Model Persistence
+scikit-learn
+joblib
+
+# Data Visualization
+matplotlib
+seaborn
+plotly
+
+# Web Application
+streamlit
+
+# Notebooks & Testing
+jupyter
+pytest
